@@ -1,0 +1,24 @@
+{
+  "name": "seda-studio-desktop",
+  "version": "1.0.0",
+  "description": "Desktop shell for Seda Studio (macOS, Windows, Linux)",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist:mac": "electron-builder --mac",
+    "dist:win": "electron-builder --win",
+    "dist:linux": "electron-builder --linux"
+  },
+  "devDependencies": {
+    "electron": "^35.0.0",
+    "electron-builder": "^26.0.0"
+  },
+  "build": {
+    "appId": "com.sedastudio.app",
+    "productName": "Seda Studio",
+    "files": ["main.js", "package.json"],
+    "mac": { "category": "public.app-category.productivity" },
+    "win": { "target": ["nsis"] },
+    "linux": { "target": ["AppImage"] }
+  }
+}

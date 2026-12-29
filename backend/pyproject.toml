@@ -1,0 +1,19 @@
+[project]
+name = "seda-studio-backend"
+version = "2.0.0"
+description = "Cross-platform Meeting & Class Audio Recorder powered by Rust + TelegramMessenger/TinyASR"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.30.0",
+    "python-multipart>=0.0.12",
+    "pydantic>=2.9.0",
+    "httpx>=0.27.0",
+    "soundfile>=0.12.1",
+    "numpy>=1.26.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.3.0",
+]

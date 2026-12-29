@@ -1,0 +1,43 @@
+# Rust build outputs
+engine/target/
+
+# Flutter build & generated files
+flutter_app/build/
+flutter_app/.dart_tool/
+flutter_app/.flutter-plugins
+flutter_app/.flutter-plugins-dependencies
+flutter_app/android/.gradle/
+flutter_app/android/local.properties
+flutter_app/android/app/src/main/jniLibs/
+flutter_app/android/app/src/main/assets/models/
+flutter_app/android/app/src/main/assets/demo_meeting.wav
+
+# Legacy Android WebView build outputs & staged assets
+android/.gradle/
+android/app/build/
+android/app/src/main/jniLibs/
+android/app/src/main/assets/models/
+android/app/src/main/assets/web/
+android/app/src/main/assets/demo_meeting.wav
+
+# Frontend & Python backend
+frontend/node_modules/
+frontend/dist/
+backend/.venv/
+**/__pycache__/
+*.pyc
+
+# Runtime data, model weights & local test samples
+data/audio/
+data/db/
+data/models/
+data/test_samples/
+
+# Large binary artifacts & OS junk
+*.tzf
+*.onnx
+*.tpar
+*.apk
+*.aab
+*.so
+.DS_Store
